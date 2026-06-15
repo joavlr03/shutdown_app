@@ -62,8 +62,3 @@ O executável será gerado na pasta `dist/`.
 | os.system | Execução do comando `shutdown` |
 | PyInstaller | Geração do executável `.exe` |
 
----
-
-## Licença
-
-MIT — sinta-se livre para usar, modificar e distribuir.
